@@ -228,3 +228,7 @@ export type {
 // ─── Request Deduplication (#76) ─────────────────────────────────────────────
 export { createRequestDeduplicator } from "./requestDedup";
 export type { DedupConfig, RequestDeduplicator } from "./requestDedup";
+
+// ─── Request-scoped network configuration (#383) ──────────────────────────
+export { resolveRequestNetwork, withNetworkScope } from "./requestScopedNetwork";
+export type { NetworkScope, RequestNetworkOptions } from "./requestScopedNetwork";
